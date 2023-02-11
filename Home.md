@@ -1,1 +1,3 @@
-Welcome to the TheSwift wiki!
+# The Swift
+
+Add the bot here: 
