@@ -6,9 +6,10 @@ node.js and npm are required. Install them [here](https://nodejs.org/).
 
 Once these are installed, run these commands:
 
-```git clone https://github.com/tecdude/TheSwift.git
+```
+git clone https://github.com/tecdude/TheSwift.git
 cd TheSwift
-npm install
+npm i
 nano config.json
 ```
 ## MongoDB
