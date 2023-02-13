@@ -5,5 +5,9 @@
 ## Settings:
 
 ### Warning DMs:
-* `/settings warning_dm` - Whether or not to send users DM's when they have been warned.
-* `/settings warning_dm_level` - Amount of data given to the user in the warn DM.
+* `/settings warn_dm warning_dm` - Whether or not to send users DM's when they have been warned.
+* `/settings warn_dm warning_dm_level` - Amount of data given to the user in the warn DM.
+
+### User Role:
+* `/settings role user_role` - Add a role for users to get.
+* `/settings role rmv_user_role` - Remove a role that users can get.
