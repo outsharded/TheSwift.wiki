@@ -1,6 +1,6 @@
 # The Swift
 
-[Add the bot here.](https://discord.com/api/oauth2/authorize?client_id=1045760873316229193&permissions=274878179328&scope=bot%20applications.commands)
+[Add the bot here.](https://discord.com/api/oauth2/authorize?client_id=1045760873316229193&permissions=268699648&scope=applications.commands%20bot)
 
 ## Settings:
 
