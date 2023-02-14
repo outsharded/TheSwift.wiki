@@ -13,8 +13,8 @@ The Swift is a server management and coding bot, built for. coding communities. 
 * `/settings role rmv_user_role` - Remove a role that users can get.
 
 ### Voting Links:
-* `/settings link link` - Add a role for users to get.
-* `/settings link rmv_link` - Remove a role that users can get.
+* `/settings link link` - Add a voting link for you server.
+* `/settings link rmv_link` - Remove a voting link for you server.
 
 ### Reports:
-* `/settings report report_channel` - Add a role for users to get.
+* `/settings report report_channel` - Set the channel for users reports to be sent to.
