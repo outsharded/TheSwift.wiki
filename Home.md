@@ -11,3 +11,10 @@
 ### User Role:
 * `/settings role user_role` - Add a role for users to get.
 * `/settings role rmv_user_role` - Remove a role that users can get.
+
+### Voting Links:
+* `/settings link link` - Add a role for users to get.
+* `/settings link rmv_link` - Remove a role that users can get.
+
+### Reports:
+* `/settings report report_channel` - Add a role for users to get.
