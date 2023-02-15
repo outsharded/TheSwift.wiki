@@ -1,7 +1,7 @@
 # The Swift
 
 The Swift is a server management and coding bot, built for. coding communities. We are in active development, so to ensure you know about updates, please [join The Swift Den.](https://discord.gg/hzDzBcP2Xv) 
-### [Add the bot here.](https://discord.com/api/oauth2/authorize?client_id=1045760873316229193&permissions=268699648&scope=bot%20applications.commands)
+### [Add the bot here.](https://discord.com/api/oauth2/authorize?client_id=1045760873316229193&permissions=269224960&scope=applications.commands%20bot)
 
 ## Settings:
 
